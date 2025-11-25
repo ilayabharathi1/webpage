@@ -1,0 +1,309 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Montserrat',;
+}
+
+body{
+    background:white;
+}
+
+header{
+    width:100%;
+    padding:15px 40px;
+    background:orange;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    color:white;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+.logo{
+    font-size:26px;
+    font-weight:700;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    margin-left:20px;
+    font-weight:500;
+    padding:8px 15px;
+    border-radius:8px;
+    transition:.3s;
+}
+
+nav a:hover{
+    background:white;
+    color:orangered;
+}
+
+.hero{
+    height:80vh;
+    background:url(./Images/Gemini_Generated_Image_35s7z635s7z635s7.png) center/cover no-repeat;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero-content h1{
+    color:white;
+    font-size:3rem;
+    text-shadow:0 4px 12px rgba(0,0,0,0.5);
+}
+
+.hero-content p{
+    color:white;
+    margin:15px 0;
+    font-size:18px;
+}
+
+.btn{
+    background:white;
+    color:orangered;
+    padding:14px 28px;
+    border-radius:30px;
+    font-weight:600;
+    text-decoration:none;
+}
+
+.btn:hover{
+    background:orangered;
+    color:white;
+}
+
+section{
+    padding:50px 40px;
+}
+
+h2{
+    text-align:center;
+    color:orangered;
+    font-size:32px;
+    margin-bottom:20px;
+}
+
+.flavour-list{
+    display:flex;
+    gap:25px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.flavour-card{
+    width:230px;
+    background:white;
+    padding:15px;
+    border-radius:15px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+    text-align:center;
+    transition:0.3s;
+}
+
+.flavour-card img{
+    width:100%;
+    height:160px;
+    border-radius:12px;
+    object-fit:cover;
+}
+
+.flavour-card:hover{
+    transform:scale(1.05);
+}
+
+.product-list{
+    display:flex;
+    gap:30px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.product-card{
+    width:270px;
+    background:white;
+    padding:20px;
+    border-radius:18px;
+    text-align:center;
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+
+.product-card img{
+    width:100%;
+    border-radius:12px;
+    height:180px;
+    object-fit:cover;
+}
+
+.price{
+    color:orangered;
+    font-weight:700;
+    margin:10px 0;
+}
+
+.buy-btn{
+    background:#ff6a00;
+    color:white;
+    padding:12px 25px;
+    border:none;
+    border-radius:25px;
+    cursor:pointer;
+}
+
+.buy-btn:hover{
+    background:orangered;
+}
+
+.offer-list{
+    display:flex;
+    gap:30px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.offer-card{
+    width:260px;
+    background:white;
+    padding:15px;
+    border-radius:18px;
+    text-align:center;
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+    position:relative;
+}
+
+.offer-card img{
+    width:100%;
+    height:170px;
+    border-radius:12px;
+    object-fit:cover;
+}
+
+.discount-tag{
+    position:absolute;
+    top:10px;
+    left:10px;
+    background:orangered;
+    color:white;
+    padding:6px 12px;
+    border-radius:8px;
+    font-size:14px;
+}
+
+.offer-btn{
+    margin-top:10px;
+    padding:10px 22px;
+    border:none;
+    border-radius:25px;
+    background:orangered;
+    color:white;
+    cursor:pointer;
+}
+
+.about-text{
+    text-align:center;
+    width:70%;
+    margin:auto;
+    color:#444;
+}
+
+.about-highlights{
+    margin-top:20px;
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
+
+.highlight{
+    padding:10px 20px;
+    background:orangered;
+    color:white;
+    border-radius:12px;
+}
+
+footer{
+    text-align:center;
+    background:orangered;
+    color:white;
+    padding:15px;
+    margin-top:30px;
+}
+.contact {
+    background:oldlace;
+    padding: 60px 40px;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.contact-form {
+    width: 350px;
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid lightgray;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: orange;
+    box-shadow: 0 0 8px rgba(255,165,0,0.3);
+}
+
+.contact-btn {
+    background: darkorange;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.contact-btn:hover {
+    background: orange;
+}
+
+.contact-info {
+    width: 300px;
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.contact-info h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: darkorange;
+}
+
+.contact-info p {
+    margin-bottom: 10px;
+    color: dimgray;
+    font-size: 16px;
+}
